@@ -8,7 +8,7 @@ Five AI-generated 3D environments (forest, steampunk, cyberpunk, Victorian, medi
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) 18+
+- [Node.js](https://nodejs.org/)
 - A [World Labs API key](https://worldlabs.ai) (to generate new worlds)
 
 ## Setup
