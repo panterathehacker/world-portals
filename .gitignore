@@ -1,0 +1,15 @@
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Docs that aren't meant for public consumption
+CLAUDE_CODE_PROMPT.md
+RECORDING_QUALITY_PROMPT.md
